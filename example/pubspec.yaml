@@ -1,0 +1,19 @@
+name: avatar_generator_example
+description: Demonstrates how to use the avatar_generator package.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.11.4
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  avatar_generator:
+    path: ../
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
