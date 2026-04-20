@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  avatar_generator:
+  vector_avatar_generator:
     path: ../
 
 dev_dependencies:

@@ -1,9 +1,9 @@
-name: avatar_generator
+name: vector_avatar_generator
 description: Highly optimized vector-based avatar generator for Flutter. Create beautiful, scalable silhouette placeholders with customizable shapes, colors, and dimensions.
 version: 1.0.0
-homepage: https://github.com/Aashir1234/avatar_generator
-repository: https://github.com/Aashir1234/avatar_generator
-issue_tracker: https://github.com/Aashir1234/avatar_generator/issues
+homepage: https://github.com/Aashir1234/vector_avatar_generator
+repository: https://github.com/Aashir1234/vector_avatar_generator
+issue_tracker: https://github.com/Aashir1234/vector_avatar_generator/issues
 
 environment:
   sdk: ^3.11.4

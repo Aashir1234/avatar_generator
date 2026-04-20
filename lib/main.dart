@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:avatar_generator/avatar_generator.dart';
+import 'package:vector_avatar_generator/vector_avatar_generator.dart';
 
 void main() {
   runApp(const MyApp());

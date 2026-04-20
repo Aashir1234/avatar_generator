@@ -1,4 +1,4 @@
-# avatar_generator
+# vector_avatar_generator
 
 A Flutter package to generate circular or square silhouette avatars using `CustomPainter`. Optimized for performance and high-quality vector-like rendering.
 
@@ -13,17 +13,17 @@ A Flutter package to generate circular or square silhouette avatars using `Custo
 
 ## Installation
 
-Add `avatar_generator` to your `pubspec.yaml` file:
+Add `vector_avatar_generator` to your `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  avatar_generator: ^1.0.0
+  vector_avatar_generator: ^1.0.0
 ```
 
 Or run this command in your terminal:
 
 ```bash
-flutter pub add avatar_generator
+flutter pub add vector_avatar_generator
 ```
 
 ## Usage
@@ -31,7 +31,7 @@ flutter pub add avatar_generator
 Import the package:
 
 ```dart
-import 'package:avatar_generator/avatar_generator.dart';
+import 'package:vector_avatar_generator/vector_avatar_generator.dart';
 ```
 
 ### Basic Circular Avatar
